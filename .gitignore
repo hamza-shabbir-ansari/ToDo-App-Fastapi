@@ -1,0 +1,15 @@
+# Virtual Environments
+venv_backend/
+venv_frontend/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/OS files
+.vscode/
+.DS_Store
+
+# Streamlit data
+.streamlit/
